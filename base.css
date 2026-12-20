@@ -1,0 +1,122 @@
+:root {
+  --bg: #050507;
+  --panel: linear-gradient(160deg, rgba(14, 14, 18, 0.72) 0%, rgba(6, 6, 8, 0.65) 100%);
+  --panel-dark: linear-gradient(180deg, rgba(5, 5, 7, 0.78) 0%, rgba(10, 10, 13, 0.68) 100%);
+  --border: rgba(234, 179, 8, 0.35);
+  --text: #f8fafc;
+  --muted: #cbd5e1;
+  --accent: #eab308;
+  --accent-hover: #ca8a04;
+  --success: #22c55e;
+  --warning: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Top-Aligned Watermark with Left & Right Edge Fade */
+body::before {
+  content: "";
+  position: fixed;
+  top: 130px;
+  left: 47%;
+  transform: translateX(-50%);
+  width: min(92vw, 1350px);
+  height: 100%;
+  background-image: url('avs-st.jpg');
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: -1;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 2%, #000 98%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 2%, #000 98%, transparent 100%);
+}
+
+input, select, button {
+  background: rgba(8, 8, 10, 0.72);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 0.88rem;
+}
+
+input::placeholder {
+  color: #94a3b8;
+}
+
+input:focus, select:focus {
+  outline: 1px solid var(--accent);
+  border-color: #fde047;
+}
+
+button {
+  background: linear-gradient(135deg, #eab308, #b45309);
+  color: #050507;
+  font-weight: 700;
+  border: 1px solid rgba(253, 224, 71, 0.45);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #facc15, #d97706);
+  color: #000;
+  box-shadow: 0 0 12px rgba(234, 179, 8, 0.4);
+}
+
+button.secondary {
+  background: rgba(18, 18, 22, 0.78);
+  color: #fef08a;
+  border: 1px solid rgba(234, 179, 8, 0.3);
+}
+
+button.secondary:hover {
+  background: rgba(234, 179, 8, 0.18);
+  color: #fff;
+}
+
+button.accept {
+  background: var(--success);
+  color: #052e16;
+  border: none;
+}
+
+button.sm-btn {
+  padding: 4px 8px;
+  font-size: 0.75rem;
+}
+
+.muted-text {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: rgba(18, 18, 22, 0.82);
+  border: 1px solid rgba(234, 179, 8, 0.3);
+  color: #fde047;
+}
