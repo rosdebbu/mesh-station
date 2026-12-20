@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/fire-site.sh</loc>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/layout.css</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/sitemap.xml</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/README.md</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/LICENSE</loc>
   </url>
   <url>
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/dhtml-fx.js</loc>
@@ -10,19 +19,46 @@
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/index.html</loc>
   </url>
   <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs2.jpg</loc>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/base.css</loc>
   </url>
   <url>
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/app.js</loc>
   </url>
   <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/README.md</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/layout.css</loc>
-  </url>
-  <url>
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/google77a4b19e8f99751c.html</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/.gitattributes</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/_config.yml</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/gateway.html</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avis-window.css</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/ss1.png</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs2.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avis-signal.js</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs-st.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs1.jpg</loc>
+  </url>
+  <url>
+    <loc>https://github.com/rosdebbu/mesh-station/blob/main/fire-site.sh</loc>
   </url>
   <url>
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/.github/workflows/fire-site.yml</loc>
@@ -31,48 +67,9 @@
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/network.js</loc>
   </url>
   <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/gateway.html</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/.gitattributes</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/.gitmodules</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avis-window.css</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs-st.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/ss1.png</loc>
-  </url>
-  <url>
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/dhtml-fx.css</loc>
   </url>
   <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avis-signal.js</loc>
-  </url>
-  <url>
     <loc>https://github.com/rosdebbu/mesh-station/blob/main/avis-dl-station.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/_config.yml</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/base.css</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/sitemap.xml</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/avs1.jpg</loc>
-  </url>
-  <url>
-    <loc>https://github.com/rosdebbu/mesh-station/blob/main/LICENSE</loc>
   </url>
 </urlset>
